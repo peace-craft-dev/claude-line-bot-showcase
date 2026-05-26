@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Mail, MessageCircle } from "lucide-react";
+import { ArrowRight, MessageCircle, Shield } from "lucide-react";
 
 export default function CTA() {
   return (
@@ -30,22 +30,24 @@ export default function CTA() {
             業種・想定会話・必要な連携機能をヒアリング → プロンプト設計 → 実装・デプロイまで一気通貫。
             まずは 30 分の無料相談からどうぞ。
           </p>
-          <div className="flex flex-col sm:flex-row gap-2.5">
+          <div className="flex flex-col sm:flex-row gap-2.5 mb-6">
             <a
               href="https://corporate-lp-nextjs.vercel.app/#contact"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-white hover:bg-bg-chat text-line-700 px-5 py-2.5 rounded-full font-bold text-sm transition-colors"
             >
               <MessageCircle className="w-4 h-4" />
-              無料相談を申し込む
+              ご相談はこちら（3 サイト経由）
               <ArrowRight className="w-4 h-4" />
             </a>
-            <a
-              href="mailto:peace.craft.dev@gmail.com?subject=PeaceCraft%20LINE%20Bot%20%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
-              className="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 text-white px-5 py-2.5 rounded-full font-bold text-sm transition-colors"
-            >
-              <Mail className="w-4 h-4" />
-              メールで相談
-            </a>
+          </div>
+          <div className="flex items-start gap-2 text-xs text-white/80 leading-relaxed border-t border-white/20 pt-4">
+            <Shield className="w-3.5 h-3.5 mt-0.5 shrink-0" />
+            <span>
+              ご相談はランサーズ・ココナラ・CrowdWorks のいずれかでお受けします。
+              本人確認済・2 段階認証有効で安全に運用しています。
+            </span>
           </div>
         </div>
       </motion.div>
