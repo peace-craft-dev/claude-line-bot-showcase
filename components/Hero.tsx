@@ -1,87 +1,55 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Bot, Sparkles } from "lucide-react";
+import { ArrowDown, Sparkles } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-hero-bg">
-      <div className="absolute inset-0 bg-grid-warm bg-grid-40 [mask-image:radial-gradient(ellipse_60%_50%_at_50%_30%,#000_50%,transparent_100%)] opacity-70" />
-      <div className="absolute inset-0 bg-radial-warm" />
+    <section className="relative pt-32 pb-12 px-6 overflow-hidden">
+      <div className="absolute inset-0 bg-dots-pattern bg-dots opacity-70 [mask-image:radial-gradient(ellipse_70%_50%_at_50%_30%,#000_50%,transparent_100%)]" />
+      <div className="absolute top-20 right-10 w-72 h-72 rounded-full bg-line-100 blur-3xl opacity-50 pointer-events-none" />
+      <div className="absolute top-40 left-10 w-60 h-60 rounded-full bg-sun-200 blur-3xl opacity-40 pointer-events-none" />
 
-      <div className="relative max-w-5xl mx-auto px-6">
+      <div className="relative max-w-5xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-warm text-xs text-sage-700 mb-6"
+          transition={{ duration: 0.4 }}
+          className="badge-pop bg-line-50 text-line-700 border border-line-200 mb-5"
         >
-          <Bot className="w-3.5 h-3.5 text-wood-500" />
-          Showcase #2 — AIチャットボット / LINE Bot
+          <Sparkles className="w-3.5 h-3.5" />
+          PeaceCraft Live Demo · Showcase #2
         </motion.div>
 
         <motion.h1
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.05 }}
-          className="font-display text-4xl md:text-6xl font-semibold tracking-tight leading-[1.1] mb-6 text-ink"
+          transition={{ duration: 0.5, delay: 0.05 }}
+          className="font-display text-4xl md:text-6xl font-extrabold tracking-tight leading-[1.05] mb-5 text-ink"
         >
-          <span className="text-gradient">Claude</span> が応答する、
+          話しかけてみて、
           <br />
-          自然な LINE Bot。
+          <span className="text-line-gradient">本物の Bot が応答する。</span>
         </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.15 }}
-          className="text-lg md:text-xl text-ink-soft max-w-2xl mb-10 leading-relaxed"
+          transition={{ duration: 0.5, delay: 0.12 }}
+          className="text-base md:text-lg text-ink-soft max-w-2xl leading-relaxed mb-6"
         >
-          LINE 公式アカウントに <span className="text-ink font-medium">Claude API</span> を組み込み、
-          FAQ・予約受付・業務サポートを 24 時間自動応答。
-          シナリオベース Bot では実現できない、自然な日本語で会話します。
+          下のチャットに自由に入力してください。「予約したい」「営業時間は？」「料金教えて」など、
+          実際に LINE Bot として運用したときの会話を、3 種類のペルソナで体験できます。
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.25 }}
-          className="grid grid-cols-3 gap-3 md:gap-6 max-w-2xl mb-10"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="flex items-center gap-2 text-xs text-ink-muted"
         >
-          {[
-            { v: "24h", l: "自動応答" },
-            { v: "2 秒", l: "平均応答時間" },
-            { v: "¥80,000〜", l: "実装費用" },
-          ].map((s) => (
-            <div key={s.l} className="text-center">
-              <div className="font-display text-2xl md:text-3xl font-semibold text-gradient mb-1">
-                {s.v}
-              </div>
-              <div className="text-xs text-ink-muted">{s.l}</div>
-            </div>
-          ))}
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.35 }}
-          className="flex flex-col sm:flex-row gap-3"
-        >
-          <a
-            href="https://corporate-lp-nextjs.vercel.app/#contact"
-            className="inline-flex items-center gap-2 bg-sage-600 hover:bg-sage-700 text-white px-6 py-3 rounded-lg font-medium shadow-glow transition-colors"
-          >
-            同じものを作る（¥80,000〜）
-            <ArrowRight className="w-4 h-4" />
-          </a>
-          <a
-            href="#demo"
-            className="inline-flex items-center justify-center gap-2 bg-white border border-border hover:border-sage-300 text-ink px-6 py-3 rounded-lg font-medium transition-colors"
-          >
-            <Sparkles className="w-4 h-4 text-wood-500" />
-            会話デモを見る
-          </a>
+          <ArrowDown className="w-3.5 h-3.5 animate-bounce" />
+          スクロールしてチャットを試す
         </motion.div>
       </div>
     </section>

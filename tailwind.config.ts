@@ -9,71 +9,93 @@ const config: Config = {
     extend: {
       colors: {
         bg: {
-          DEFAULT: "#faf7f2",
-          soft: "#f4f0e8",
+          DEFAULT: "#f7faf7",
           card: "#ffffff",
-          warm: "#f7f2e8",
+          chat: "#f7f6f1",
+          accent: "#fef9e7",
         },
         border: {
-          DEFAULT: "#e5e0d6",
-          strong: "#d6cfc0",
+          DEFAULT: "#e6efe7",
+          strong: "#c9d9c9",
         },
         ink: {
-          DEFAULT: "#2c3530",
-          soft: "#6b7370",
-          muted: "#9aa19e",
-        },
-        sage: {
-          50: "#f0f4f1",
-          100: "#dde7e0",
-          200: "#b8cdc1",
-          300: "#92b29f",
-          400: "#6e9682",
-          500: "#5a7d6b",
-          600: "#46624f",
-          700: "#374f3f",
-          800: "#2a3c30",
-          900: "#1d2a22",
-        },
-        wood: {
-          50: "#faf5ec",
-          100: "#f2e7d2",
-          200: "#e6d2ad",
-          300: "#d8bb87",
-          400: "#cba66d",
-          500: "#b8946a",
-          600: "#9c7c56",
-          700: "#7e6244",
-          800: "#5f4a33",
-          900: "#3f3122",
+          DEFAULT: "#1c2620",
+          soft: "#5a685e",
+          muted: "#8b988f",
         },
         line: {
-          green: "#06c755",
-          bubble: "#f0f0f0",
+          50: "#e6f9ee",
+          100: "#c5f0d6",
+          200: "#92e5b1",
+          300: "#5dd58c",
+          400: "#2cc46a",
+          500: "#06c755",
+          600: "#05a747",
+          700: "#04893a",
+          800: "#03682c",
+          900: "#024b1f",
+        },
+        sun: {
+          200: "#fef0a3",
+          300: "#fde87a",
+          400: "#fcde52",
+          500: "#f5cb2c",
+        },
+        pop: {
+          pink: "#ff7a9c",
+          peach: "#ffb088",
+          mint: "#7be3c8",
+          sky: "#7dc8f5",
         },
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-serif)", "Georgia", "serif"],
-        mono: ["var(--font-mono)", "Menlo", "monospace"],
+        sans: [
+          "var(--font-rounded)",
+          "var(--font-inter)",
+          "system-ui",
+          "sans-serif",
+        ],
+        display: [
+          "var(--font-rounded)",
+          "system-ui",
+          "sans-serif",
+        ],
       },
       backgroundImage: {
-        "grid-warm":
-          "linear-gradient(to right, rgba(90,125,107,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(90,125,107,0.06) 1px, transparent 1px)",
-        "radial-warm":
-          "radial-gradient(ellipse at top, rgba(90,125,107,0.10), transparent 60%)",
-        "sage-gradient":
-          "linear-gradient(135deg, #5a7d6b 0%, #b8946a 100%)",
-        "hero-bg":
-          "linear-gradient(180deg, #faf7f2 0%, #f4f0e8 100%)",
+        "line-gradient":
+          "linear-gradient(135deg, #06c755 0%, #2cc46a 100%)",
+        "sun-gradient":
+          "linear-gradient(135deg, #fcde52 0%, #ff7a9c 100%)",
+        "dots-pattern":
+          "radial-gradient(rgba(6,199,85,0.10) 1.5px, transparent 1.5px)",
       },
       backgroundSize: {
-        "grid-40": "40px 40px",
+        dots: "20px 20px",
       },
       boxShadow: {
-        soft: "0 1px 2px rgba(44,53,48,0.04), 0 8px 24px rgba(44,53,48,0.04)",
-        card: "0 2px 4px rgba(44,53,48,0.05), 0 12px 40px rgba(44,53,48,0.06)",
-        glow: "0 0 40px -8px rgba(90,125,107,0.30)",
+        soft: "0 1px 2px rgba(6,82,42,0.04), 0 4px 16px rgba(6,82,42,0.06)",
+        pop: "0 4px 0 rgba(4,137,58,0.20), 0 8px 24px rgba(6,199,85,0.16)",
+        focus: "0 0 0 4px rgba(6,199,85,0.25)",
+      },
+      keyframes: {
+        "pop-in": {
+          "0%": { opacity: "0", transform: "scale(0.92) translateY(8px)" },
+          "100%": { opacity: "1", transform: "scale(1) translateY(0)" },
+        },
+        "typing-bounce": {
+          "0%, 80%, 100%": { transform: "scale(0.6)", opacity: "0.4" },
+          "40%": { transform: "scale(1)", opacity: "1" },
+        },
+        wave: {
+          "0%, 100%": { transform: "rotate(0deg)" },
+          "25%": { transform: "rotate(15deg)" },
+          "75%": { transform: "rotate(-10deg)" },
+        },
+      },
+      animation: {
+        "pop-in": "pop-in 0.3s ease-out",
+        "typing-bounce": "typing-bounce 1.2s ease-in-out infinite",
+        wave: "wave 1.6s ease-in-out infinite",
       },
     },
   },

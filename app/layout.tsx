@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Noto_Serif_JP } from "next/font/google";
+import { Inter, M_PLUS_Rounded_1c } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -8,22 +8,21 @@ const inter = Inter({
   display: "swap",
 });
 
-const notoSerif = Noto_Serif_JP({
+const rounded = M_PLUS_Rounded_1c({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-serif",
+  weight: ["400", "500", "700", "800"],
+  variable: "--font-rounded",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title:
-    "Claude API 搭載 LINE Bot 実例 | PeaceCraft",
+  title: "Claude LINE Bot｜PeaceCraft Live Demo",
   description:
-    "FastAPI + LINE Messaging API + Claude API で構築する LINE 公式アカウント Bot。FAQ・予約・業務サポート Bot へ展開可能な実例。PeaceCraft の AI チャットボット実装。",
+    "実際にメッセージを送って、Claude API 風の応答を体験できる LINE Bot 実装のライブデモ。PeaceCraft のチャットボット制作実例。",
   openGraph: {
-    title: "Claude API 搭載 LINE Bot 実例 | PeaceCraft",
+    title: "Claude LINE Bot｜PeaceCraft Live Demo",
     description:
-      "Claude が自然な日本語で応答する LINE Bot。FAQ・予約・業務サポートをカスタム実装。",
+      "LINE Bot に質問してみよう。3 種類のペルソナで応答を切替できる、PeaceCraft 製ライブデモ。",
     type: "website",
     locale: "ja_JP",
   },
@@ -37,7 +36,7 @@ export default function RootLayout({
   return (
     <html
       lang="ja"
-      className={`${inter.variable} ${notoSerif.variable}`}
+      className={`${inter.variable} ${rounded.variable}`}
     >
       <body className="bg-bg text-ink antialiased">{children}</body>
     </html>

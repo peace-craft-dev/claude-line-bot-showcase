@@ -1,9 +1,7 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import ChatDemo from "@/components/ChatDemo";
-import UseCases from "@/components/UseCases";
-import Architecture from "@/components/Architecture";
-import Features from "@/components/Features";
+import LiveChat from "@/components/LiveChat";
+import Capabilities from "@/components/Capabilities";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 
@@ -13,10 +11,8 @@ export default function Home() {
       <Header />
       <main className="min-h-screen bg-bg text-ink">
         <Hero />
-        <ChatDemo />
-        <UseCases />
-        <Architecture />
-        <Features />
+        <LiveChat />
+        <Capabilities />
         <CTA />
       </main>
       <Footer />
